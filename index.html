@@ -1,0 +1,530 @@
+<!doctype html>
+<html lang="ar" dir="rtl" id="htmlRoot">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>مطعم ابن عائشة | Restaurant Ibn Aicha - المحمدية</title>
+    <link rel="preconnect" href="https://googleapis.com" />
+    <link rel="preconnect" href="https://gstatic.com" crossorigin />
+    <link href="https://googleapis.com" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <!-- 1. الشريط العلوي (Navbar) -->
+    <nav class="navbar">
+      <div class="container nav-container">
+        <a href="#home" class="logo">
+          <span class="logo-icon">🐟</span>
+          <div class="logo-text">
+            <strong data-ar="مطعم ابن عائشة" data-fr="Restaurant Ibn Aicha"
+              >مطعم ابن عائشة</strong
+            >
+            <small
+              data-ar="القصبة العتيقة - المحمدية"
+              data-fr="Ancienne Kasbah - Mohammedia"
+              >القصبة - المحمدية</small
+            >
+          </div>
+        </a>
+
+        <ul class="nav-links" id="navLinks">
+          <li>
+            <a href="#home" data-ar="الرئيسية" data-fr="Accueil">الرئيسية</a>
+          </li>
+          <li>
+            <a
+              href="#bestseller"
+              data-ar="الأكثر طلباً"
+              data-fr="Meilleures Ventes"
+              >الأكثر طلباً</a
+            >
+          </li>
+          <li>
+            <a href="#menu" data-ar="قائمة الأسماك" data-fr="Notre Carte"
+              >قائمة الأسماك</a
+            >
+          </li>
+          <li>
+            <a href="#about" data-ar="عن المطعم" data-fr="À Propos"
+              >عن المطعم</a
+            >
+          </li>
+          <li>
+            <a href="#contact" data-ar="الموقع والتواصل" data-fr="Contact"
+              >الموقع والتواصل</a
+            >
+          </li>
+        </ul>
+
+        <div class="nav-actions">
+          <button id="langBtn" class="lang-btn" onclick="toggleLang()">
+            🌐 Français
+          </button>
+          <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- 2. قسم الترحيب الرئيسي (Hero Section) -->
+    <header id="home" class="hero">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <span
+          class="hero-tag"
+          data-ar="نكهة الأطلسي الأصيلة في قلب المحمدية"
+          data-fr="Saveurs authentiques de l'Atlantique à Mohammedia"
+        >
+          نكهة الأطلسي الأصيلة في قلب المحمدية
+        </span>
+        <h1
+          class="hero-title"
+          data-ar="أجود أنواع السمك وفواكه البحر"
+          data-fr="Le Meilleur du Poisson & Fruits de Mer"
+        >
+          أجود أنواع السمك وفواكه البحر
+        </h1>
+        <p
+          class="hero-desc"
+          data-ar="نستقبلكم في القصبة العتيقة بمدينة المحمدية لتذوق أشهى أطباق السمك المقلي المقرمش، المشوي على الفحم، وطواجن فواكه البحر الطازجة يومياً من الميناء."
+          data-fr="Bienvenue à l'Ancienne Kasbah de Mohammedia pour déguster nos poissons frits croustillants, grillades au charbon et fruits de mer frais du jour."
+        >
+          نستقبلكم في القصبة العتيقة بمدينة المحمدية لتذوق أشهى أطباق السمك
+          المقلي المقرمش، المشوي على الفحم، وطواجن فواكه البحر الطازجة يومياً من
+          الميناء.
+        </p>
+        <div class="hero-btns">
+          <a
+            href="#menu"
+            class="btn btn-terracotta"
+            data-ar="اكتشف القائمة"
+            data-fr="VOIR LA CARTE"
+            >اكتشف القائمة</a
+          >
+          <a
+            href="https://wa.me"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-cream"
+            data-ar="اطلب عبر واتساب"
+            data-fr="COMMANDER (WHATSAPP)"
+          >
+            اطلب عبر واتساب
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- 3. قسم الأكثر مبيعاً (Best Seller) -->
+    <section id="bestseller" class="bestseller-section">
+      <div class="zellige-border"></div>
+      <div class="container">
+        <h2
+          class="section-script-title"
+          data-ar="الأكثر طلباً لدينا"
+          data-fr="Nos Meilleures Ventes"
+        >
+          الأكثر طلباً لدينا
+        </h2>
+        <p
+          class="section-sub"
+          data-ar="أطباق يختارها زبناؤنا يومياً لنضارتها وتتبيلتها المغربية الخاصة"
+          data-fr="Les plats favoris de nos clients, préparés avec notre marinade marocaine secrète"
+        >
+          أطباق يختارها زبناؤنا يومياً لنضارتها وتتبيلتها المغربية الخاصة
+        </p>
+
+        <div class="bestseller-grid">
+          <div class="best-card">
+            <div class="best-img">
+              <img src="images/fried-fish.jpg" alt="تشكيلة سمك مقلي" />
+            </div>
+            <div class="best-info">
+              <h3
+                data-ar="تشكيلة سمك مقلي ملكي"
+                data-fr="Friture Royale de Poissons"
+              >
+                تشكيلة سمك مقلي ملكي
+              </h3>
+              <p
+                data-ar="ميرلان، صول، كلامار وقمرون مقلي مقرمش مع صلصة الطماطم المغربية والسلطة."
+                data-fr="Merlan, sole, calamars et crevettes croustillants servis avec zaalouk et salade marocaine."
+              >
+                ميرلان، صول، كلامار وقمرون مقلي مقرمش مع صلصة الطماطم المغربية
+                والسلطة.
+              </p>
+              <span class="price-tag">90 DH</span>
+            </div>
+          </div>
+
+          <div class="best-card">
+            <div class="best-img">
+              <img src="images/grilled-fish.jpg" alt="سمك مشوي على الفحم" />
+            </div>
+            <div class="best-info">
+              <h3
+                data-ar="دوراد أو باجو مشوي على الفحم"
+                data-fr="Dorade ou Pageot Grillé"
+              >
+                دوراد أو باجو مشوي على الفحم
+              </h3>
+              <p
+                data-ar="سمك طازج متبل بالشرمولة المغربية، الثوم، القزبر وزيت الزيتون مشوي بعناية."
+                data-fr="Poisson frais mariné à la chermoula marocaine, ail, coriandre et huile d'olive, grillé au charbon."
+              >
+                سمك طازج متبل بالشرمولة المغربية، الثوم، القزبر وزيت الزيتون
+                مشوي بعناية.
+              </p>
+              <span class="price-tag">85 DH</span>
+            </div>
+          </div>
+
+          <div class="best-card">
+            <div class="best-img">
+              <img
+                src="images/seafood-platter.jpg"
+                alt="طاجين وبايلا فواكه البحر"
+              />
+            </div>
+            <div class="best-info">
+              <h3
+                data-ar="بايلا وطاجين فواكه البحر"
+                data-fr="Paëlla & Tajine Fruits de Mer"
+              >
+                بايلا وطاجين فواكه البحر
+              </h3>
+              <p
+                data-ar="مزيج غني من القمرون، الكلامار، بلح البحر والسمك الأبيض بتوابل الزعفران الحر."
+                data-fr="Mélange généreux de crevettes, calamars, moules et poisson blanc parfumé au safran."
+              >
+                مزيج غني من القمرون، الكلامار، بلح البحر والسمك الأبيض بتوابل
+                الزعفران الحر.
+              </p>
+              <span class="price-tag">110 DH</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- 4. قائمة الطعام الكاملة بالتصنيف -->
+    <section id="menu" class="menu-section">
+      <div class="container">
+        <h2
+          class="section-script-title"
+          data-ar="قائمة مطعم ابن عائشة"
+          data-fr="La Carte Ibn Aicha"
+        >
+          قائمة مطعم ابن عائشة
+        </h2>
+
+        <div class="menu-filters">
+          <button
+            class="filter-btn active"
+            onclick="filterMenu('all', this)"
+            data-ar="الكل"
+            data-fr="Tout"
+          >
+            الكل
+          </button>
+          <button
+            class="filter-btn"
+            onclick="filterMenu('fried', this)"
+            data-ar="سمك مقلي"
+            data-fr="Poissons Frits"
+          >
+            سمك مقلي
+          </button>
+          <button
+            class="filter-btn"
+            onclick="filterMenu('grilled', this)"
+            data-ar="سمك مشوي"
+            data-fr="Poissons Grillés"
+          >
+            سمك مشوي
+          </button>
+          <button
+            class="filter-btn"
+            onclick="filterMenu('seafood', this)"
+            data-ar="فواكه البحر"
+            data-fr="Fruits de Mer"
+          >
+            فواكه البحر
+          </button>
+        </div>
+
+        <div class="menu-grid" id="menuGrid">
+          <div class="menu-item" data-cat="fried">
+            <div class="menu-item-head">
+              <h4
+                data-ar="طبق ميرلان مقلي (Merlan)"
+                data-fr="Assiette Merlan Frit"
+              >
+                طبق ميرلان مقلي (Merlan)
+              </h4>
+              <span>65 DH</span>
+            </div>
+            <p
+              data-ar="سمك ميرلان طازج مقرمش مع بطاطس، صلصة حارة وخبز مغربي."
+              data-fr="Merlan frais croustillant avec frites, sauce maison et pain traditionnel."
+            >
+              سمك ميرلان طازج مقرمش مع بطاطس، صلصة حارة وخبز مغربي.
+            </p>
+          </div>
+
+          <div class="menu-item" data-cat="fried">
+            <div class="menu-item-head">
+              <h4
+                data-ar="سمك الصول المقلي (Sole)"
+                data-fr="Sole Frite Fraîche"
+              >
+                سمك الصول المقلي (Sole)
+              </h4>
+              <span>80 DH</span>
+            </div>
+            <p
+              data-ar="سمك الصول الأطلسي الطري بتتبيلة الليمون والكمون."
+              data-fr="Sole de l'Atlantique tendre marinée au citron et cumin."
+            >
+              سمك الصول الأطلسي الطري بتتبيلة الليمون والكمون.
+            </p>
+          </div>
+
+          <div class="menu-item" data-cat="grilled">
+            <div class="menu-item-head">
+              <h4
+                data-ar="سردين مشوي على الطريقة المغربية"
+                data-fr="Sardines Grillées à la Marocaine"
+              >
+                سردين مشوي على الطريقة المغربية
+              </h4>
+              <span>45 DH</span>
+            </div>
+            <p
+              data-ar="سردين المحمدية الطازج مشوي على الجمر مع تكتوكة مغربية."
+              data-fr="Sardines fraîches de Mohammedia grillées au charbon avec taktouka."
+            >
+              سردين المحمدية الطازج مشوي على الجمر مع تكتوكة مغربية.
+            </p>
+          </div>
+
+          <div class="menu-item" data-cat="grilled">
+            <div class="menu-item-head">
+              <h4
+                data-ar="سمك الدرعي مشوي (Loup Bar)"
+                data-fr="Loup Bar Grillé au Charbon"
+              >
+                سمك الدرعي مشوي (Loup Bar)
+              </h4>
+              <span>95 DH</span>
+            </div>
+            <p
+              data-ar="سمك اللو بار مشوي بالكامل مع خضار سوتيه وأرز بالزعفران."
+              data-fr="Loup bar entier grillé accompagné de légumes sautés et riz au safran."
+            >
+              سمك اللو بار مشوي بالكامل مع خضار سوتيه وأرز بالزعفران.
+            </p>
+          </div>
+
+          <div class="menu-item" data-cat="seafood">
+            <div class="menu-item-head">
+              <h4
+                data-ar="طاجين القمرون بيل بيل (Pil-Pil)"
+                data-fr="Tajine Crevettes Pil-Pil"
+              >
+                طاجين القمرون بيل بيل (Pil-Pil)
+              </h4>
+              <span>75 DH</span>
+            </div>
+            <p
+              data-ar="قمرون مطهو في زيت الزيتون البكر، الثوم، الفلفل الحار والقزبر."
+              data-fr="Crevettes mijotées à l'huile d'olive vierge, ail, piment doux et coriandre."
+            >
+              قمرون مطهو في زيت الزيتون البكر، الثوم، الفلفل الحار والقزبر.
+            </p>
+          </div>
+
+          <div class="menu-item" data-cat="seafood">
+            <div class="menu-item-head">
+              <h4
+                data-ar="كلامار مشوي أو مقلي (Calamars)"
+                data-fr="Calamars Grillés ou Frits"
+              >
+                كلامار مشوي أو مقلي (Calamars)
+              </h4>
+              <span>85 DH</span>
+            </div>
+            <p
+              data-ar="حلقات الكلامار الطرية تقدم مع الليمون وصلصة التارتار."
+              data-fr="Anneaux de calamars tendres servis avec citron et sauce tartare."
+            >
+              حلقات الكلامار الطرية تقدم مع الليمون وصلصة التارتار.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. قسم الشيف والتقييمات -->
+    <section id="about" class="testimonial-section">
+      <div class="container testimonial-box">
+        <div class="chef-avatar">👨‍🍳</div>
+        <blockquote
+          data-ar="« في مطعم ابن عائشة بالقصبة العتيقة، نختار أسماكنا كل صباح مباشرة من قوارب الصيد بالمحمدية لنقدم لكم مذاق البحر الأصيل وكرم الضيافة المغربية. »"
+          data-fr="« Au Restaurant Ibn Aicha à l'Ancienne Kasbah, nous sélectionnons nos poissons chaque matin directement des bateaux de pêche de Mohammedia pour vous offrir le vrai goût de la mer. »"
+        >
+          « في مطعم ابن عائشة بالقصبة العتيقة، نختار أسماكنا كل صباح مباشرة من
+          قوارب الصيد بالمحمدية لنقدم لكم مذاق البحر الأصيل وكرم الضيافة
+          المغربية. »
+        </blockquote>
+        <cite
+          data-ar="إدارة مطعم ابن عائشة — القصبة العتيقة، المحمدية"
+          data-fr="Direction Restaurant Ibn Aicha — Ancienne Kasbah, Mohammedia"
+        >
+          إدارة مطعم ابن عائشة — القصبة العتيقة، المحمدية
+        </cite>
+      </div>
+    </section>
+
+    <!-- 6. قسم الاشتراك في العروض -->
+    <section class="subscribe-section">
+      <div class="subscribe-overlay"></div>
+      <div class="container subscribe-content">
+        <h2
+          class="section-script-title"
+          data-ar="اشترك في عروضنا اليومية"
+          data-fr="Inscrivez-vous à nos offres"
+        >
+          اشترك في عروضنا اليومية
+        </h2>
+        <p
+          data-ar="توصل بأحدث أطباق اليوم وأسعار الأسماك الطازجة وعروض العائلات في مطعم ابن عائشة."
+          data-fr="Recevez nos plats du jour, arrivages frais et offres familiales du Restaurant Ibn Aicha."
+        >
+          توصل بأحدث أطباق اليوم وأسعار الأسماك الطازجة وعروض العائلات في مطعم
+          ابن عائشة.
+        </p>
+        <form class="subscribe-form" onsubmit="handleSubscribe(event)">
+          <input
+            type="email"
+            required
+            placeholder="البريد الإلكتروني / Votre Email"
+          />
+          <button
+            type="submit"
+            class="btn btn-terracotta"
+            data-ar="اشتراك"
+            data-fr="S'INSCRIRE"
+          >
+            اشتراك
+          </button>
+        </form>
+      </div>
+    </section>
+    <!-- قسم الخريطة التفاعلية (القصبة العتيقة - المحمدية) -->
+    <section class="map-section">
+      <div class="container">
+        <h2
+          class="section-script-title"
+          data-ar="موقعنا في القصبة العتيقة"
+          data-fr="Notre Emplacement à l'Ancienne Kasbah"
+        >
+          موقعنا في القصبة العتيقة
+        </h2>
+        <p
+          class="section-sub"
+          data-ar="زورونا في قلب القصبة العتيقة بمدينة المحمدية للاستمتاع بأشهى أطباق البحر"
+          data-fr="Rendez-nous visite au cœur de l'Ancienne Kasbah à Mohammedia"
+        >
+          زورونا في قلب القصبة العتيقة بمدينة المحمدية للاستمتاع بأشهى أطباق
+          البحر
+        </p>
+
+        <div class="map-frame">
+          <iframe
+            width="100%"
+            height="360"
+            style="border:0;"
+            loading="lazy"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=-7.3940%2C33.6955%2C-7.3795%2C33.7035&layer=mapnik&marker=33.6994%2C-7.3868"
+            title="خريطة مطعم ابن عائشة - القصبة العتيقة المحمدية"
+          ></iframe>
+        </div>
+        <div style="text-align: center; margin-top: 18px;">
+          <a href="https://www.google.com/maps/search/?api=1&query=33.6994,-7.3868" target="_blank" rel="noopener noreferrer" class="btn btn-terracotta" data-ar="��� افتح الاتجاهات في خرائط جوجل" data-fr="��� Ouvrir l'itinéraire sur Google Maps">
+            ��� افتح الاتجاهات في خرائط جوجل
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. التذييل ومعلومات الموقع -->
+    <footer id="contact" class="footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <h3 data-ar="مطعم ابن عائشة" data-fr="Restaurant Ibn Aicha">
+            مطعم ابن عائشة
+          </h3>
+          <p
+            data-ar="وجهتكم المفضلة لعشاق السمك المقلي، المشوي وفواكه البحر في أجواء مغربية عائلية دافئة."
+            data-fr="Votre adresse incontournable pour les amateurs de poissons frits, grillés et fruits de mer dans une ambiance familiale marocaine."
+          >
+            وجهتكم المفضلة لعشاق السمك المقلي، المشوي وفواكه البحر في أجواء
+            مغربية عائلية دافئة.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-ar="العنوان وأوقات العمل" data-fr="Adresse & Horaires">
+            العنوان وأوقات العمل
+          </h4>
+          <p
+            data-ar="📍 القصبة العتيقة، مدينة المحمدية، المغرب"
+            data-fr="📍 Ancienne Kasbah, Mohammedia, Maroc"
+          >
+            📍 القصبة العتيقة، مدينة المحمدية، المغرب
+          </p>
+          <p
+            data-ar="🕒 يومياً من 12:00 ظهراً إلى 23:00 ليلاً"
+            data-fr="🕒 Tous les jours de 12h00 à 23h00"
+          >
+            🕒 يومياً من 12:00 ظهراً إلى 23:00 ليلاً
+          </p>
+          <p dir="ltr">📞 +212 6 00 00 00 00</p>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-ar="روابط سريعة" data-fr="Liens Rapides">روابط سريعة</h4>
+          <ul>
+            <li>
+              <a href="#home" data-ar="الرئيسية" data-fr="Accueil">الرئيسية</a>
+            </li>
+            <li>
+              <a
+                href="#bestseller"
+                data-ar="الأكثر طلباً"
+                data-fr="Meilleures Ventes"
+                >الأكثر طلباً</a
+              >
+            </li>
+            <li>
+              <a href="#menu" data-ar="قائمة الأسماك" data-fr="Notre Carte"
+                >قائمة الأسماك</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p
+          data-ar="© 2026 مطعم ابن عائشة - المحمدية. جميع الحقوق محفوظة."
+          data-fr="© 2026 Restaurant Ibn Aicha - Mohammedia. Tous droits réservés."
+        >
+          © 2026 مطعم ابن عائشة - المحمدية. جميع الحقوق محفوظة.
+        </p>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,115 @@
+/* =========================================================
+   التجاوب الدقيق مع شاشات الهاتف والأجهزة اللوحية (Responsive)
+   ========================================================= */
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 14px;
+    width: 100%;
+  }
+
+  /* ضبط الشريط العلوي ليظهر الشعار وزر اللغة وزر القائمة بوضوح */
+  .nav-container {
+    flex-wrap: nowrap;
+    gap: 8px;
+  }
+
+  .logo {
+    gap: 6px;
+    min-width: 0;
+  }
+
+  .logo-icon {
+    font-size: 1.5rem;
+  }
+
+  .logo-text strong {
+    font-size: 1.1rem;
+    white-space: nowrap;
+  }
+
+  .logo-text small {
+    font-size: 0.7rem;
+    white-space: nowrap;
+  }
+
+  .nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-shrink: 0;
+  }
+
+  .lang-btn {
+    padding: 6px 10px;
+    font-size: 0.8rem;
+  }
+
+  .menu-toggle {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--terracotta);
+    color: #fff;
+    border: none;
+    font-size: 1.2rem;
+    width: 36px;
+    height: 34px;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: var(--cream-bg);
+    flex-direction: column;
+    padding: 18px;
+    border-bottom: 2px solid var(--terracotta);
+    text-align: center;
+    gap: 14px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  /* إصلاح قص النصوص والأسعار في بطاقات القائمة على الهاتف */
+  .bestseller-grid,
+  .menu-grid,
+  .footer-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .menu-item {
+    padding: 16px 14px;
+    width: 100%;
+  }
+
+  .menu-item-head {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .menu-item-head h4 {
+    font-size: 1rem;
+  }
+
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .testimonial-box blockquote {
+    font-size: 1.25rem;
+    padding: 0 6px;
+  }
+}
