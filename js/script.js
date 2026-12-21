@@ -50,3 +50,16 @@ function handleSubscribe(e) {
   alert(msg);
   e.target.reset();
 }
+
+// تشغيل زر الصعود للأعلى
+const scrollTopBtn = document.getElementById("scrollTopBtn");
+window.addEventListener("scroll", () => {
+  if (window.scrollY > 300) {
+    scrollTopBtn.classList.add("show");
+  } else {
+    scrollTopBtn.classList.remove("show");
+  }
+});
+function scrollToTop() {
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
