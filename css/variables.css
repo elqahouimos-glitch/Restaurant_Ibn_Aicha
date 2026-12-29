@@ -1,0 +1,84 @@
+/* 1. المتغيرات والألوان الأساسية والخطوط المحلية للمشروع */
+
+/* تحميل جميع أوزان خط كايرو من ملفات المشروع المحلية */
+@font-face {
+  font-family: "Cairo";
+  src: url("../fonts/Cairo-ExtraLight.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cairo";
+  src: url("../fonts/Cairo-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cairo";
+  src: url("../fonts/Cairo-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cairo";
+  src: url("../fonts/Cairo-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cairo";
+  src: url("../fonts/Cairo-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cairo";
+  src: url("../fonts/Cairo-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cairo";
+  src: url("../fonts/Cairo-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cairo";
+  src: url("../fonts/Cairo-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* متغيرات الألوان الدافئة والفاخرة المستخدمة في جميع الأقسام */
+:root {
+  --espresso: #1a1412;
+  --espresso-soft: #241c18;
+  --warm-gold: #d4a359;
+  --gold-light: #e6c280;
+  --terracotta: #c87a68;
+  --terracotta-dark: #a85d4d;
+  --warm-cream: #faf5eb;
+  --cream-soft: #f3eadb;
+  --ink: #32261f;
+  --muted: #765f52;
+  --white: #ffffff;
+  --shadow: 0 18px 45px rgba(26, 20, 18, 0.14);
+  --radius: 18px;
+  --font-main: "Cairo", "Segoe UI", Tahoma, sans-serif;
+}

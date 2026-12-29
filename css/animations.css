@@ -1,0 +1,184 @@
+/* حركات ظهور العناصر والسلايدر والأزرار المخصصة */
+
+/* حركة ظهور العناصر عند دخولها منطقة العرض */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* تأخير متدرج لبطاقات الشبكات لخلق ظهور طبيعي */
+.bestseller-grid .reveal:nth-child(2),
+.gallery-grid .reveal:nth-child(2),
+.menu-grid .reveal:nth-child(2),
+.menu-grid .reveal:nth-child(5) {
+  transition-delay: 0.12s;
+}
+
+.bestseller-grid .reveal:nth-child(3),
+.gallery-grid .reveal:nth-child(3),
+.menu-grid .reveal:nth-child(3),
+.menu-grid .reveal:nth-child(6) {
+  transition-delay: 0.24s;
+}
+
+.gallery-grid .reveal:nth-child(4) {
+  transition-delay: 0.36s;
+}
+
+/* حركة نبض عداد السلة عند إضافة صنف جديد */
+.cart-count.bump {
+  animation: count-bump 0.35s ease;
+}
+
+@keyframes count-bump {
+  0% {
+    transform: scale(1);
+  }
+  55% {
+    transform: scale(1.35);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* حركة دخول النصوص في شريحة الترحيب */
+@keyframes fadeUpHero {
+  from {
+    opacity: 0;
+    translate: 0 18px;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+/* نسخ حركة الدخول لإعادة تشغيلها مع كل شريحة مختلفة */
+@keyframes fadeUpHeroSecond {
+  from {
+    opacity: 0;
+    translate: 0 18px;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+@keyframes fadeUpHeroThird {
+  from {
+    opacity: 0;
+    translate: 0 18px;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+@keyframes fadeUpHeroFourth {
+  from {
+    opacity: 0;
+    translate: 0 18px;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+/* حركة طفو خفيفة للشارة العلوية */
+@keyframes floatBadge {
+  0%,
+  100% {
+    translate: 0 0;
+  }
+  50% {
+    translate: 0 -4px;
+  }
+}
+
+/* إعادة تشغيل حركة النصوص عند تغيير الشريحة النشطة */
+.hero:has(.hero-slide:nth-child(1).active) .hero-content .eyebrow {
+  animation:
+    fadeUpHero 0.7s ease 0.1s both,
+    floatBadge 3s ease-in-out 0.8s infinite;
+}
+
+.hero:has(.hero-slide:nth-child(2).active) .hero-content .eyebrow {
+  animation:
+    fadeUpHeroSecond 0.7s ease 0.1s both,
+    floatBadge 3s ease-in-out 0.8s infinite;
+}
+
+.hero:has(.hero-slide:nth-child(3).active) .hero-content .eyebrow {
+  animation:
+    fadeUpHeroThird 0.7s ease 0.1s both,
+    floatBadge 3s ease-in-out 0.8s infinite;
+}
+
+.hero:has(.hero-slide:nth-child(4).active) .hero-content .eyebrow {
+  animation:
+    fadeUpHeroFourth 0.7s ease 0.1s both,
+    floatBadge 3s ease-in-out 0.8s infinite;
+}
+
+.hero:has(.hero-slide:nth-child(1).active) .hero-content h1 {
+  animation: fadeUpHero 0.7s ease 0.25s both;
+}
+
+.hero:has(.hero-slide:nth-child(2).active) .hero-content h1 {
+  animation: fadeUpHeroSecond 0.7s ease 0.25s both;
+}
+
+.hero:has(.hero-slide:nth-child(3).active) .hero-content h1 {
+  animation: fadeUpHeroThird 0.7s ease 0.25s both;
+}
+
+.hero:has(.hero-slide:nth-child(4).active) .hero-content h1 {
+  animation: fadeUpHeroFourth 0.7s ease 0.25s both;
+}
+
+.hero:has(.hero-slide:nth-child(1).active) .hero-content p {
+  animation: fadeUpHero 0.7s ease 0.4s both;
+}
+
+.hero:has(.hero-slide:nth-child(2).active) .hero-content p {
+  animation: fadeUpHeroSecond 0.7s ease 0.4s both;
+}
+
+.hero:has(.hero-slide:nth-child(3).active) .hero-content p {
+  animation: fadeUpHeroThird 0.7s ease 0.4s both;
+}
+
+.hero:has(.hero-slide:nth-child(4).active) .hero-content p {
+  animation: fadeUpHeroFourth 0.7s ease 0.4s both;
+}
+
+/* حركة ناعمة للأزرار عند المرور عليها */
+.btn,
+.add-cart,
+.filter-btn,
+.hero-arrow,
+.gallery-item {
+  transition-duration: 0.25s;
+}
+
+/* احترام تفضيل المستخدم بتقليل الحركة */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

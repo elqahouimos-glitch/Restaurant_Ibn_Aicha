@@ -1,0 +1,847 @@
+<!doctype html>
+<html lang="ar" dir="rtl" id="htmlRoot">
+  <head>
+    <!-- تعريف الصفحة وترميزها وتوافقها مع الشاشات -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="مطعم ابن عائشة للسمك المقلي والمشوي وفواكه البحر بالقصبة العتيقة في المحمدية"
+    />
+    <title>مطعم ابن عائشة | Restaurant Ibn Aicha</title>
+
+    <!-- ربط ملفات التنسيق المنفصلة حسب وظيفتها -->
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/cart-modal.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link rel="stylesheet" href="css/map.css" />
+  </head>
+  <body>
+    <!-- شريط التنقل الرئيسي مع تبديل اللغة وسلة الطلبات -->
+    <nav class="navbar" aria-label="التنقل الرئيسي">
+      <div class="container nav-container">
+        <a href="#home" class="logo" aria-label="العودة إلى الرئيسية">
+          <span class="logo-mark" aria-hidden="true">🐟</span>
+          <span class="logo-copy">
+            <strong data-ar="مطعم ابن عائشة" data-fr="Restaurant Ibn Aicha"
+              >مطعم ابن عائشة</strong
+            >
+            <small
+              data-ar="القصبة العتيقة · المحمدية"
+              data-fr="Ancienne Kasbah · Mohammedia"
+              >القصبة العتيقة · المحمدية</small
+            >
+          </span>
+        </a>
+
+        <ul class="nav-links" id="navLinks">
+          <li>
+            <a href="#home" data-ar="الرئيسية" data-fr="Accueil">الرئيسية</a>
+          </li>
+          <li>
+            <a href="#bestseller" data-ar="الأكثر طلباً" data-fr="Populaires"
+              >الأكثر طلباً</a
+            >
+          </li>
+          <li>
+            <a href="#menu" data-ar="قائمة الطعام" data-fr="La carte"
+              >قائمة الطعام</a
+            >
+          </li>
+          <li>
+            <a href="#gallery" data-ar="المعرض" data-fr="Galerie">المعرض</a>
+          </li>
+          <li>
+            <a href="#reservation" data-ar="حجز طاولة" data-fr="Réserver"
+              >حجز طاولة</a
+            >
+          </li>
+          <li>
+            <a href="#contact" data-ar="التواصل" data-fr="Contact">التواصل</a>
+          </li>
+        </ul>
+
+        <div class="nav-actions">
+          <button
+            class="lang-btn"
+            id="langBtn"
+            type="button"
+            aria-label="تبديل اللغة"
+          >
+            🌐 Français
+          </button>
+          <button
+            class="cart-trigger"
+            id="cartTrigger"
+            type="button"
+            aria-label="فتح سلة الطلبات"
+          >
+            <span aria-hidden="true">🛒</span>
+            <span class="cart-count" id="cartCount">0</span>
+          </button>
+          <button
+            class="menu-toggle"
+            id="menuToggle"
+            type="button"
+            aria-label="فتح القائمة"
+            aria-expanded="false"
+          >
+            ☰
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- بداية المحتوى الرئيسي: الواجهة والأقسام التعريفية والخدمات -->
+    <main id="main-content">
+      <!-- قسم الترحيب المتحرك الذي يعرض صور الأطباق المحلية -->
+      <header id="home" class="hero" aria-label="قسم الترحيب">
+        <div class="hero-slides" id="heroSlides">
+          <div
+            class="hero-slide active"
+            style="background-image: url(&quot;images/hero-bg.jpg&quot;)"
+          ></div>
+          <div
+            class="hero-slide"
+            style="background-image: url(&quot;images/fried-fish.jpg&quot;)"
+          ></div>
+          <div
+            class="hero-slide"
+            style="background-image: url(&quot;images/grilled-fish.jpg&quot;)"
+          ></div>
+          <div
+            class="hero-slide"
+            style="
+              background-image: url(&quot;images/seafood-platter.jpg&quot;);
+            "
+          ></div>
+        </div>
+        <div class="hero-shade"></div>
+        <div class="container hero-content">
+          <span
+            class="eyebrow"
+            data-ar="نكهة فضالة الأصيلة"
+            data-fr="Saveurs authentiques de Fidala"
+            >نكهة فضالة الأصيلة</span
+          >
+          <h1
+            data-ar="تذوق البحر في قلب فضالة القصبة "
+            data-fr="Savourez la mer au cœur de Fidala Kasbah"
+          >
+            تذوق البحر في قلب فضالة القصبة
+          </h1>
+          <p
+            data-ar="سمك طازج يومياً، مقلي بمقرمشات ذهبية أو مشوي على الفحم، مع كرم الضيافة المغربية."
+            data-fr="Poissons frais du jour, frits croustillants ou grillés au charbon, avec l'hospitalité marocaine."
+          >
+            سمك طازج يومياً، مقلي بمقرمشات ذهبية أو مشوي على الفحم، مع كرم
+            الضيافة المغربية.
+          </p>
+          <div class="hero-actions">
+            <a
+              class="btn btn-primary"
+              href="#menu"
+              data-ar="اكتشف القائمة"
+              data-fr="Découvrir la carte"
+              >اكتشف القائمة</a
+            >
+            <a
+              class="btn btn-outline"
+              href="#reservation"
+              data-ar="احجز طاولتك"
+              data-fr="Réserver une table"
+              >احجز طاولتك</a
+            >
+          </div>
+        </div>
+        <button
+          class="hero-arrow hero-prev"
+          id="heroPrev"
+          type="button"
+          aria-label="الشريحة السابقة"
+        >
+          ‹
+        </button>
+        <button
+          class="hero-arrow hero-next"
+          id="heroNext"
+          type="button"
+          aria-label="الشريحة التالية"
+        >
+          ›
+        </button>
+        <div
+          class="hero-dots"
+          id="heroDots"
+          aria-label="اختيار شريحة العرض"
+        ></div>
+        <div class="hero-ornament" aria-hidden="true"></div>
+      </header>
+
+      <!-- قسم الأطباق الأكثر طلباً -->
+      <section id="bestseller" class="section bestseller-section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span
+              class="section-kicker"
+              data-ar="اختيارات الزبناء"
+              data-fr="Choix des clients"
+              >اختيارات الزبناء</span
+            >
+            <h2 data-ar="الأكثر طلباً لدينا" data-fr="Nos meilleures ventes">
+              الأكثر طلباً لدينا
+            </h2>
+            <p
+              data-ar="أطباق مختارة بعناية من الميناء وتُحضّر بتتبيلاتنا المغربية الخاصة."
+              data-fr="Des plats choisis au port et préparés avec nos marinades marocaines."
+            >
+              أطباق مختارة بعناية من الميناء وتُحضّر بتتبيلاتنا المغربية الخاصة.
+            </p>
+          </div>
+          <div class="bestseller-grid">
+            <article class="dish-card reveal">
+              <img
+                src="images/fried-fish.jpg"
+                alt="تشكيلة سمك مقلي"
+                loading="lazy"
+              />
+              <div class="dish-card-body">
+                <span
+                  class="dish-badge"
+                  data-ar="الأكثر مبيعاً"
+                  data-fr="Best-seller"
+                  >الأكثر مبيعاً</span
+                >
+                <h3 data-ar="تشكيلة سمك مقلي ملكي" data-fr="Friture royale">
+                  تشكيلة سمك مقلي ملكي
+                </h3>
+                <p
+                  data-ar="ميرلان، صول، كلامار وقمرون مقرمش مع سلطة طازجة."
+                  data-fr="Merlan, sole, calamars et crevettes croustillants avec salade fraîche."
+                >
+                  ميرلان، صول، كلامار وقمرون مقرمش مع سلطة طازجة.
+                </p>
+                <div class="dish-footer">
+                  <strong>90 DH</strong
+                  ><button
+                    class="add-cart"
+                    type="button"
+                    data-name-ar="تشكيلة سمك مقلي ملكي"
+                    data-name-fr="Friture royale"
+                    data-price="90"
+                    data-ar="أضف للسلة"
+                    data-fr="Ajouter"
+                  >
+                    أضف للسلة
+                  </button>
+                </div>
+              </div>
+            </article>
+            <article class="dish-card reveal">
+              <img
+                src="images/grilled-fish.jpg"
+                alt="سمك مشوي على الفحم"
+                loading="lazy"
+              />
+              <div class="dish-card-body">
+                <span class="dish-badge" data-ar="من الفحم" data-fr="Au charbon"
+                  >من الفحم</span
+                >
+                <h3
+                  data-ar="دوراد مشوي بالشرمولة"
+                  data-fr="Dorade grillée à la chermoula"
+                >
+                  دوراد مشوي بالشرمولة
+                </h3>
+                <p
+                  data-ar="سمك طازج متبل بالشرمولة والثوم والقزبر وزيت الزيتون."
+                  data-fr="Poisson frais mariné à la chermoula, ail, coriandre et huile d'olive."
+                >
+                  سمك طازج متبل بالشرمولة والثوم والقزبر وزيت الزيتون.
+                </p>
+                <div class="dish-footer">
+                  <strong>85 DH</strong
+                  ><button
+                    class="add-cart"
+                    type="button"
+                    data-name-ar="دوراد مشوي بالشرمولة"
+                    data-name-fr="Dorade grillée à la chermoula"
+                    data-price="85"
+                    data-ar="أضف للسلة"
+                    data-fr="Ajouter"
+                  >
+                    أضف للسلة
+                  </button>
+                </div>
+              </div>
+            </article>
+            <article class="dish-card reveal">
+              <img
+                src="images/seafood-platter.jpg"
+                alt="طاجين فواكه البحر"
+                loading="lazy"
+              />
+              <div class="dish-card-body">
+                <span
+                  class="dish-badge"
+                  data-ar="للأجواء العائلية"
+                  data-fr="Pour la famille"
+                  >للأجواء العائلية</span
+                >
+                <h3 data-ar="طاجين فواكه البحر" data-fr="Tajine fruits de mer">
+                  طاجين فواكه البحر
+                </h3>
+                <p
+                  data-ar="قمرون، كلامار، بلح البحر وسمك أبيض بتوابل الزعفران."
+                  data-fr="Crevettes, calamars, moules et poisson blanc au safran."
+                >
+                  قمرون، كلامار، بلح البحر وسمك أبيض بتوابل الزعفران.
+                </p>
+                <div class="dish-footer">
+                  <strong>110 DH</strong
+                  ><button
+                    class="add-cart"
+                    type="button"
+                    data-name-ar="طاجين فواكه البحر"
+                    data-name-fr="Tajine fruits de mer"
+                    data-price="110"
+                    data-ar="أضف للسلة"
+                    data-fr="Ajouter"
+                  >
+                    أضف للسلة
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- قائمة الطعام القابلة للتصفية وإضافة الأصناف للسلة -->
+      <section id="menu" class="section menu-section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span
+              class="section-kicker"
+              data-ar="من الميناء إلى مائدتك"
+              data-fr="Du port à votre table"
+              >من الميناء إلى مائدتك</span
+            >
+            <h2 data-ar="قائمة مطعم ابن عائشة" data-fr="La carte Ibn Aicha">
+              قائمة مطعم ابن عائشة
+            </h2>
+          </div>
+          <div class="menu-filters" role="group" aria-label="تصفية القائمة">
+            <button
+              class="filter-btn active"
+              type="button"
+              data-category="all"
+              data-ar="الكل"
+              data-fr="Tout"
+            >
+              الكل
+            </button>
+            <button
+              class="filter-btn"
+              type="button"
+              data-category="fried"
+              data-ar="سمك مقلي"
+              data-fr="Poissons frits"
+            >
+              سمك مقلي
+            </button>
+            <button
+              class="filter-btn"
+              type="button"
+              data-category="grilled"
+              data-ar="سمك مشوي"
+              data-fr="Poissons grillés"
+            >
+              سمك مشوي
+            </button>
+            <button
+              class="filter-btn"
+              type="button"
+              data-category="seafood"
+              data-ar="فواكه البحر"
+              data-fr="Fruits de mer"
+            >
+              فواكه البحر
+            </button>
+          </div>
+          <div class="menu-grid" id="menuGrid">
+            <article class="menu-item reveal" data-cat="fried">
+              <div>
+                <h3 data-ar="ميرلان مقلي" data-fr="Merlan frit">ميرلان مقلي</h3>
+                <p
+                  data-ar="مقرمش مع بطاطس وصلاة يومية."
+                  data-fr="Croustillant avec frites et salade du jour."
+                >
+                  مقرمش مع بطاطس وصلاة يومية.
+                </p>
+              </div>
+              <div class="menu-item-action">
+                <strong>65 DH</strong
+                ><button
+                  class="add-cart"
+                  type="button"
+                  data-name-ar="ميرلان مقلي"
+                  data-name-fr="Merlan frit"
+                  data-price="65"
+                  data-ar="أضف للسلة"
+                  data-fr="Ajouter"
+                >
+                  أضف للسلة
+                </button>
+              </div>
+            </article>
+            <article class="menu-item reveal" data-cat="fried">
+              <div>
+                <h3 data-ar="صول مقلي" data-fr="Sole frite">صول مقلي</h3>
+                <p
+                  data-ar="سمك صول طري بتتبيلة الليمون والكمون."
+                  data-fr="Sole tendre marinée au citron et cumin."
+                >
+                  سمك صول طري بتتبيلة الليمون والكمون.
+                </p>
+              </div>
+              <div class="menu-item-action">
+                <strong>80 DH</strong
+                ><button
+                  class="add-cart"
+                  type="button"
+                  data-name-ar="صول مقلي"
+                  data-name-fr="Sole frite"
+                  data-price="80"
+                  data-ar="أضف للسلة"
+                  data-fr="Ajouter"
+                >
+                  أضف للسلة
+                </button>
+              </div>
+            </article>
+            <article class="menu-item reveal" data-cat="grilled">
+              <div>
+                <h3 data-ar="سردين مشوي" data-fr="Sardines grillées">
+                  سردين مشوي
+                </h3>
+                <p
+                  data-ar="سردين المحمدية الطازج على الجمر."
+                  data-fr="Sardines fraîches de Mohammedia au charbon."
+                >
+                  سردين المحمدية الطازج على الجمر.
+                </p>
+              </div>
+              <div class="menu-item-action">
+                <strong>45 DH</strong
+                ><button
+                  class="add-cart"
+                  type="button"
+                  data-name-ar="سردين مشوي"
+                  data-name-fr="Sardines grillées"
+                  data-price="45"
+                  data-ar="أضف للسلة"
+                  data-fr="Ajouter"
+                >
+                  أضف للسلة
+                </button>
+              </div>
+            </article>
+            <article class="menu-item reveal" data-cat="grilled">
+              <div>
+                <h3 data-ar="لو بار مشوي" data-fr="Loup bar grillé">
+                  لو بار مشوي
+                </h3>
+                <p
+                  data-ar="سمك كامل مشوي مع خضار وأرز بالزعفران."
+                  data-fr="Poisson entier grillé avec légumes et riz safrané."
+                >
+                  سمك كامل مشوي مع خضار وأرز بالزعفران.
+                </p>
+              </div>
+              <div class="menu-item-action">
+                <strong>95 DH</strong
+                ><button
+                  class="add-cart"
+                  type="button"
+                  data-name-ar="لو بار مشوي"
+                  data-name-fr="Loup bar grillé"
+                  data-price="95"
+                  data-ar="أضف للسلة"
+                  data-fr="Ajouter"
+                >
+                  أضف للسلة
+                </button>
+              </div>
+            </article>
+            <article class="menu-item reveal" data-cat="seafood">
+              <div>
+                <h3 data-ar="قمرون بيل بيل" data-fr="Crevettes pil-pil">
+                  قمرون بيل بيل
+                </h3>
+                <p
+                  data-ar="قمرون بالثوم والفلفل وزيت الزيتون."
+                  data-fr="Crevettes à l'ail, piment et huile d'olive."
+                >
+                  قمرون بالثوم والفلفل وزيت الزيتون.
+                </p>
+              </div>
+              <div class="menu-item-action">
+                <strong>75 DH</strong
+                ><button
+                  class="add-cart"
+                  type="button"
+                  data-name-ar="قمرون بيل بيل"
+                  data-name-fr="Crevettes pil-pil"
+                  data-price="75"
+                  data-ar="أضف للسلة"
+                  data-fr="Ajouter"
+                >
+                  أضف للسلة
+                </button>
+              </div>
+            </article>
+            <article class="menu-item reveal" data-cat="seafood">
+              <div>
+                <h3
+                  data-ar="كلامار مشوي أو مقلي"
+                  data-fr="Calamars grillés ou frits"
+                >
+                  كلامار مشوي أو مقلي
+                </h3>
+                <p
+                  data-ar="حلقات كلامار طرية مع الليمون."
+                  data-fr="Anneaux de calamars tendres avec citron."
+                >
+                  حلقات كلامار طرية مع الليمون.
+                </p>
+              </div>
+              <div class="menu-item-action">
+                <strong>85 DH</strong
+                ><button
+                  class="add-cart"
+                  type="button"
+                  data-name-ar="كلامار مشوي أو مقلي"
+                  data-name-fr="Calamars grillés ou frits"
+                  data-price="85"
+                  data-ar="أضف للسلة"
+                  data-fr="Ajouter"
+                >
+                  أضف للسلة
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- قسم قصة المطعم وإدارة المطبخ -->
+      <section id="about" class="story-section">
+        <div class="container story-grid">
+          <div class="story-photo reveal">
+            <img src="images/hero-bg.jpg" alt="مطعم ابن عائشة" loading="lazy" />
+          </div>
+          <div class="story-copy reveal">
+            <span
+              class="section-kicker"
+              data-ar="منذ سنوات في القصبة"
+              data-fr="Depuis des années dans la Kasbah"
+              >منذ سنوات في القصبة</span
+            >
+            <h2
+              data-ar="بحر المحمدية على مائدتك"
+              data-fr="La mer de Mohammedia dans votre assiette"
+            >
+              بحر المحمدية على مائدتك
+            </h2>
+            <p
+              data-ar="نختار أسماكنا كل صباح مباشرة من قوارب الصيد، ونحضّرها بطريقتنا المغربية التي تجمع بين البساطة والنكهة الغنية."
+              data-fr="Nous sélectionnons nos poissons chaque matin aux bateaux de pêche et les préparons avec une cuisine marocaine simple et riche."
+            >
+              نختار أسماكنا كل صباح مباشرة من قوارب الصيد، ونحضّرها بطريقتنا
+              المغربية التي تجمع بين البساطة والنكهة الغنية.
+            </p>
+            <blockquote
+              data-ar="« نطبخ كما نرحب: بصدق، بحرارة، وبمنتجات البحر الطازجة. »"
+              data-fr="« Nous cuisinons comme nous accueillons : avec sincérité, chaleur et produits frais. »"
+            >
+              « نطبخ كما نرحب: بصدق، بحرارة، وبمنتجات البحر الطازجة. »
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <!-- معرض الصور القابل للتكبير عند النقر -->
+      <section id="gallery" class="section gallery-section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span
+              class="section-kicker"
+              data-ar="من المطبخ إلى العدسة"
+              data-fr="De la cuisine à l'objectif"
+              >من المطبخ إلى العدسة</span
+            >
+            <h2 data-ar="معرض أطباقنا" data-fr="Galerie de nos plats">
+              معرض أطباقنا
+            </h2>
+          </div>
+          <div class="gallery-grid">
+            <button
+              class="gallery-item reveal"
+              type="button"
+              data-image="images/hero-bg.jpg"
+              aria-label="تكبير صورة الأطباق"
+            >
+              <img
+                src="images/hero-bg.jpg"
+                alt="أطباق مطعم ابن عائشة"
+                loading="lazy"
+              />
+            </button>
+            <button
+              class="gallery-item reveal"
+              type="button"
+              data-image="images/fried-fish.jpg"
+              aria-label="تكبير صورة السمك المقلي"
+            >
+              <img src="images/fried-fish.jpg" alt="سمك مقلي" loading="lazy" />
+            </button>
+            <button
+              class="gallery-item reveal"
+              type="button"
+              data-image="images/grilled-fish.jpg"
+              aria-label="تكبير صورة السمك المشوي"
+            >
+              <img
+                src="images/grilled-fish.jpg"
+                alt="سمك مشوي"
+                loading="lazy"
+              />
+            </button>
+            <button
+              class="gallery-item reveal"
+              type="button"
+              data-image="images/seafood-platter.jpg"
+              aria-label="تكبير صورة فواكه البحر"
+            >
+              <img
+                src="images/seafood-platter.jpg"
+                alt="فواكه البحر"
+                loading="lazy"
+              />
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- نموذج حجز الطاولة وإرسال التأكيد عبر واتساب -->
+      <section id="reservation" class="section reservation-section">
+        <div class="container reservation-grid">
+          <div class="reservation-copy reveal">
+            <span
+              class="section-kicker"
+              data-ar="مكانك بانتظارك"
+              data-fr="Votre table vous attend"
+              >مكانك بانتظارك</span
+            >
+            <h2 data-ar="احجز طاولتك الآن" data-fr="Réservez votre table">
+              احجز طاولتك الآن
+            </h2>
+            <p
+              data-ar="اختر التفاصيل وسنؤكد الحجز عبر واتساب سريعاً."
+              data-fr="Choisissez vos détails et confirmez votre réservation sur WhatsApp."
+            >
+              اختر التفاصيل وسنؤكد الحجز عبر واتساب سريعاً.
+            </p>
+          </div>
+          <form class="reservation-form reveal" id="reservationForm">
+            <label
+              ><span data-ar="الاسم الكامل" data-fr="Nom complet"
+                >الاسم الكامل</span
+              ><input id="reserveName" type="text" required autocomplete="name"
+            /></label>
+            <label
+              ><span data-ar="عدد الأشخاص" data-fr="Nombre de personnes"
+                >عدد الأشخاص</span
+              ><input
+                id="reservePeople"
+                type="number"
+                min="1"
+                max="20"
+                value="2"
+                required
+            /></label>
+            <label
+              ><span data-ar="التاريخ" data-fr="Date">التاريخ</span
+              ><input id="reserveDate" type="date" required
+            /></label>
+            <label
+              ><span data-ar="الوقت" data-fr="Heure">الوقت</span
+              ><input id="reserveTime" type="time" required
+            /></label>
+            <button
+              class="btn btn-primary"
+              type="submit"
+              data-ar="تأكيد الحجز عبر واتساب"
+              data-fr="Confirmer sur WhatsApp"
+            >
+              تأكيد الحجز عبر واتساب
+            </button>
+          </form>
+        </div>
+      </section>
+
+      <!-- خريطة القصبة العتيقة وروابط الاتجاهات -->
+      <section id="map" class="section map-section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span
+              class="section-kicker"
+              data-ar="تفضل بزيارتنا"
+              data-fr="Venez nous visiter"
+              >تفضل بزيارتنا</span
+            >
+            <h2
+              data-ar="نقابلكم في القصبة العتيقة"
+              data-fr="Retrouvez-nous à l'Ancienne Kasbah"
+            >
+              نقابلكم في القصبة العتيقة
+            </h2>
+          </div>
+          <div id="kasbah-map-container" class="reveal"></div>
+        </div>
+      </section>
+      <!-- نهاية المحتوى الرئيسي -->
+    </main>
+
+    <!-- تذييل الصفحة ومعلومات الاتصال -->
+    <footer id="contact" class="footer">
+      <div class="container footer-grid">
+        <div>
+          <h3 data-ar="مطعم ابن عائشة" data-fr="Restaurant Ibn Aicha">
+            مطعم ابن عائشة
+          </h3>
+          <p
+            data-ar="وجهتك المفضلة للسمك المقلي والمشوي وفواكه البحر في المحمدية."
+            data-fr="Votre adresse pour poissons frits, grillés et fruits de mer à Mohammedia."
+          >
+            وجهتك المفضلة للسمك المقلي والمشوي وفواكه البحر في المحمدية.
+          </p>
+        </div>
+        <div>
+          <h4 data-ar="العنوان" data-fr="Adresse">العنوان</h4>
+          <p
+            data-ar="القصبة العتيقة، المحمدية، المغرب"
+            data-fr="Ancienne Kasbah, Mohammedia, Maroc"
+          >
+            القصبة العتيقة، المحمدية، المغرب
+          </p>
+          <p
+            data-ar="يومياً من 12:00 إلى 23:00"
+            data-fr="Tous les jours de 12h00 à 23h00"
+          >
+            يومياً من 12:00 إلى 23:00
+          </p>
+        </div>
+        <div>
+          <h4 data-ar="تواصل معنا" data-fr="Contact">تواصل معنا</h4>
+          <a
+            href="https://wa.me/212600000000"
+            target="_blank"
+            rel="noopener noreferrer"
+            >WhatsApp: +212 600 000 000</a
+          >
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p
+          data-ar="© 2026 مطعم ابن عائشة - المحمدية"
+          data-fr="© 2026 Restaurant Ibn Aicha - Mohammedia"
+        >
+          © 2026 مطعم ابن عائشة - المحمدية
+        </p>
+      </div>
+    </footer>
+
+    <!-- نافذة السلة المنبثقة ومجموعة التحكم بها -->
+    <div class="drawer-overlay" id="drawerOverlay">
+      <aside
+        class="cart-drawer"
+        id="cartDrawer"
+        aria-hidden="true"
+        aria-label="سلة الطلبات"
+      >
+        <div class="drawer-header">
+          <h2 data-ar="سلة طلباتك" data-fr="Votre panier">سلة طلباتك</h2>
+          <button id="cartClose" type="button" aria-label="إغلاق السلة">
+            ×
+          </button>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+        <div
+          class="cart-empty"
+          id="cartEmpty"
+          data-ar="سلتك فارغة. أضف طبقاً من القائمة."
+          data-fr="Votre panier est vide. Ajoutez un plat."
+        >
+          سلتك فارغة. أضف طبقاً من القائمة.
+        </div>
+        <div class="drawer-footer">
+          <div class="cart-total">
+            <span data-ar="المجموع" data-fr="Total">المجموع</span
+            ><strong id="cartTotal">0 DH</strong>
+          </div>
+          <label
+            class="cart-note-label"
+            for="cartNote"
+            data-ar="اسمك أو ملاحظات الطلب (اختياري)"
+            data-fr="Votre nom ou vos notes (facultatif)"
+            >اسمك أو ملاحظات الطلب (اختياري)</label
+          >
+          <input
+            class="cart-note"
+            id="cartNote"
+            type="text"
+            autocomplete="name"
+            data-ar-placeholder="اكتب اسمك أو ملاحظاتك"
+            data-fr-placeholder="Écrivez votre nom ou vos notes"
+            placeholder="اكتب اسمك أو ملاحظاتك"
+          />
+          <button
+            class="btn btn-primary cart-submit"
+            id="cartSubmit"
+            type="button"
+            data-ar="إرسال الطلب عبر واتساب"
+            data-fr="Envoyer sur WhatsApp"
+          >
+            إرسال الطلب عبر واتساب
+          </button>
+        </div>
+      </aside>
+    </div>
+
+    <!-- نافذة تكبير صور المعرض -->
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <button id="lightboxClose" type="button" aria-label="إغلاق الصورة">
+        ×
+      </button>
+      <img id="lightboxImage" src="" alt="صورة مكبرة للطبق" />
+    </div>
+
+    <!-- زر الصعود إلى أعلى الصفحة -->
+    <button
+      class="back-to-top"
+      id="backToTop"
+      type="button"
+      aria-label="العودة إلى أعلى الصفحة"
+    >
+      ↑
+    </button>
+
+    <!-- تشغيل منطق السلة والسلايدر واللغة -->
+    <script src="js/script.js"></script>
+    <script src="js/map.js"></script>
+  </body>
+</html>
