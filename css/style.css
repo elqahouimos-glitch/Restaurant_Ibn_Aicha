@@ -76,9 +76,28 @@ button {
   flex-shrink: 0;
 }
 
-.logo-mark {
-  font-size: 2rem;
+/* ضبط حجم الشعار الدائري في شريط التنقل */
+.navbar-logo {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  object-fit: contain;
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
 }
+
+.logo:hover .navbar-logo {
+  transform: scale(1.08);
+}
+
+/* تصغير الشعار قليلاً على شاشات الهاتف */
+@media (max-width: 768px) {
+  .navbar-logo {
+    width: 44px;
+    height: 44px;
+  }
+}
+
 
 .logo-copy strong,
 .logo-copy small {
